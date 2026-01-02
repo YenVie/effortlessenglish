@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Effortless English - Interactive Learning Platform</title>
+    <meta name="description"
+        content="Transform your English learning with interactive lessons, synchronized transcripts, and gamified progress tracking">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- PDF.js for transcript loading -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+</head>
+
+<body>
+    <!-- Main Container -->
+    <div class="app-container">
+
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <div class="logo">
+                    <div class="logo-icon">🎓</div>
+                    <h1>Effortless<span class="gradient-text">English</span></h1>
+                </div>
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                    <span class="theme-icon">🌙</span>
+                </button>
+            </div>
+
+            <!-- Navigation Tabs -->
+            <nav class="nav-tabs">
+                <button class="nav-tab active" data-view="dashboard">
+                    <span class="tab-icon">📊</span>
+                    <span class="tab-label">Dashboard</span>
+                </button>
+                <button class="nav-tab" data-view="lessons">
+                    <span class="tab-icon">📚</span>
+                    <span class="tab-label">Lessons</span>
+                </button>
+                <button class="nav-tab" data-view="vocabulary">
+                    <span class="tab-icon">💡</span>
+                    <span class="tab-label">Vocabulary</span>
+                </button>
+                <button class="nav-tab" data-view="progress">
+                    <span class="tab-icon">🏆</span>
+                    <span class="tab-label">Progress</span>
+                </button>
+            </nav>
+
+            <!-- Current Lesson Info (when playing) -->
+            <div class="current-lesson-info" id="currentLessonInfo" style="display: none;">
+                <div class="lesson-thumbnail">🎵</div>
+                <div class="lesson-details">
+                    <p class="lesson-title-small">Loading...</p>
+                    <p class="lesson-subtitle">DVD 1 - Level 1</p>
+                </div>
+            </div>
+
+            <!-- Quick Stats -->
+            <div class="quick-stats">
+                <div class="stat-item">
+                    <div class="stat-value" id="streakCount">0</div>
+                    <div class="stat-label">Day Streak</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value" id="completedCount">0</div>
+                    <div class="stat-label">Completed</div>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+
+            <!-- Dashboard View -->
+            <section class="view-section active" id="dashboardView">
+                <div class="section-header">
+                    <h2>Welcome back! 👋</h2>
+                    <p class="section-subtitle">Continue your English learning journey</p>
+                </div>
+
+                <div class="dashboard-grid">
+                    <!-- Continue Learning Card -->
+                    <div class="card feature-card gradient-border">
+                        <div class="card-icon">🚀</div>
+                        <h3>Continue Learning</h3>
+                        <p>Pick up where you left off</p>
+                        <button class="btn btn-primary" id="continueBtn">Start Lesson</button>
+                    </div>
+
+                    <!-- Today's Goal -->
+                    <div class="card stats-card">
+                        <h3>Today's Goal</h3>
+                        <div class="progress-ring">
+                            <svg width="120" height="120">
+                                <circle cx="60" cy="60" r="50" class="progress-ring-bg"></circle>
+                                <circle cx="60" cy="60" r="50" class="progress-ring-fill" id="progressRing"></circle>
+                            </svg>
+                            <div class="progress-text">
+                                <span class="progress-value" id="todayProgress">0</span>
+                                <span class="progress-unit">min</span>
+                            </div>
+                        </div>
+                        <p class="goal-text">Goal: 30 minutes</p>
+                    </div>
+
+                    <!-- Recent Achievements -->
+                    <div class="card achievements-card">
+                        <h3>Recent Achievements</h3>
+                        <div class="achievements-list" id="achievementsList">
+                            <div class="achievement-badge">🎯 First Lesson</div>
+                            <div class="achievement-badge locked">🔥 7 Day Streak</div>
+                            <div class="achievement-badge locked">⭐ 10 Lessons</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Lessons View -->
+            <section class="view-section" id="lessonsView">
+                <div class="section-header">
+                    <h2>All Lessons 📚</h2>
+                    <div class="search-filter">
+                        <input type="search" class="search-input" id="lessonSearch" placeholder="Search lessons...">
+                        <select class="filter-select" id="dvdFilter">
+                            <option value="all">All DVDs</option>
+                            <option value="dvd1">DVD 1 - Original</option>
+                            <option value="dvd2">DVD 2 - Flow</option>
+                            <option value="dvd3">DVD 3 - Real English</option>
+                            <option value="dvd4">DVD 4 - Business</option>
+                            <option value="dvd5">DVD 5 - Power</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="lessons-grid" id="lessonsGrid">
+                    <!-- Lessons will be loaded dynamically -->
+                    <div class="loading-state">
+                        <div class="spinner"></div>
+                        <p>Scanning your lessons...</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Vocabulary View -->
+            <section class="view-section" id="vocabularyView">
+                <div class="section-header">
+                    <h2>Vocabulary Review 💡</h2>
+                    <button class="btn btn-secondary" id="startQuizBtn">Start Quiz</button>
+                </div>
+
+                <div class="vocabulary-content">
+                    <div class="flashcard-container" id="flashcardContainer">
+                        <p class="empty-state">Complete lessons to build your vocabulary collection</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Progress View -->
+            <section class="view-section" id="progressView">
+                <div class="section-header">
+                    <h2>Your Progress 🏆</h2>
+                </div>
+
+                <div class="progress-grid">
+                    <div class="card">
+                        <h3>Study Statistics</h3>
+                        <div class="stat-row">
+                            <span>Total Study Time</span>
+                            <strong id="totalStudyTime">0 hours</strong>
+                        </div>
+                        <div class="stat-row">
+                            <span>Lessons Completed</span>
+                            <strong id="lessonsCompleted">0 / 0</strong>
+                        </div>
+                        <div class="stat-row">
+                            <span>Current Streak</span>
+                            <strong id="currentStreak">0 days</strong>
+                        </div>
+                        <div class="stat-row">
+                            <span>Vocabulary Mastered</span>
+                            <strong id="vocabMastered">0 words</strong>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <h3>This Week</h3>
+                        <div class="week-chart" id="weekChart">
+                            <!-- Week activity chart -->
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Lesson Player (shown when lesson is active) -->
+            <div class="lesson-player" id="lessonPlayer" style="display: none;">
+                <div class="player-header">
+                    <button class="btn-close" id="closePlayer">✕</button>
+                    <div class="player-title">
+                        <h3 id="playerLessonTitle">Lesson Title</h3>
+                        <p id="playerLessonSubtitle">DVD 1 - Level 1</p>
+                    </div>
+                    <div class="audio-tabs">
+                        <button class="audio-tab active" data-audio-type="audio">📖 Main Audio</button>
+                        <button class="audio-tab" data-audio-type="mini_story">🔄 Mini Story</button>
+                        <button class="audio-tab" data-audio-type="vocabulary">💡 Vocabulary</button>
+                    </div>
+
+                    <div class="player-actions">
+                        <button class="btn-icon" id="toggleTranscript" title="Toggle transcript">📄</button>
+                        <button class="btn-icon" id="toggleSettings" title="Settings">⚙️</button>
+                    </div>
+                </div>
+
+                <div class="player-content">
+                    <!-- Audio Player Controls -->
+                    <div class="audio-player" id="audioPlayer">
+                        <audio id="audioElement" preload="metadata"></audio>
+
+                        <div class="audio-controls">
+                            <button class="control-btn" id="playPauseBtn">
+                                <span class="play-icon">▶</span>
+                            </button>
+
+                            <div class="time-display">
+                                <span id="currentTime">0:00</span>
+                                <div class="progress-bar">
+                                    <div class="progress-track">
+                                        <div class="progress-fill" id="progressFill"></div>
+                                        <input type="range" class="progress-slider" id="progressSlider" min="0"
+                                            max="100" value="0">
+                                    </div>
+                                </div>
+                                <span id="duration">0:00</span>
+                            </div>
+
+                            <div class="secondary-controls">
+                                <button class="control-btn small" id="repeatBtn" title="A-B Repeat">🔁</button>
+                                <div class="speed-control">
+                                    <label>Speed:</label>
+                                    <select id="playbackSpeed">
+                                        <option value="0.5">0.5x</option>
+                                        <option value="0.75">0.75x</option>
+                                        <option value="1" selected>1x</option>
+                                        <option value="1.25">1.25x</option>
+                                        <option value="1.5">1.5x</option>
+                                        <option value="2">2x</option>
+                                    </select>
+                                </div>
+                                <div class="volume-control">
+                                    <button class="control-btn small" id="volumeBtn">🔊</button>
+                                    <input type="range" class="volume-slider" id="volumeSlider" min="0" max="100"
+                                        value="100">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Transcript Viewer -->
+                    <div class="transcript-viewer" id="transcriptViewer">
+                        <div class="transcript-controls">
+                            <button class="btn-small" id="increaseFontBtn">A+</button>
+                            <button class="btn-small" id="decreaseFontBtn">A-</button>
+                        </div>
+                        <div class="transcript-content" id="transcriptContent">
+                            <p class="loading-text">Loading transcript...</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </main>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="app.js"></script>
+</body>
+
+</html>

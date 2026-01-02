@@ -1,0 +1,44 @@
+# Audio files (very large)
+*.mp3
+*.wav
+*.m4a
+
+# PDF files (transcripts)
+*.pdf
+
+# DVD folders with large content
+DVD1*/
+DVD2*/
+DVD3*/
+DVD4*/
+DVD5*/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environment
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp

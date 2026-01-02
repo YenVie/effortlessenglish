@@ -1,0 +1,299 @@
+{
+  "total_lessons": 22,
+  "lessons": [
+    {
+      "id": 1,
+      "title": "Day of the dead",
+      "dvd": "DVD1 Original Effortless English",
+      "level": "Lever 1",
+      "files": {
+        "audio": "DVD1 Original Effortless English/Lever 1/Bai 01 Day of the dead/Day of the Dead Audio.mp3",
+        "mini_story": "DVD1 Original Effortless English/Lever 1/Bai 01 Day of the dead/Day of the Dead MS.mp3",
+        "vocabulary": "DVD1 Original Effortless English/Lever 1/Bai 01 Day of the dead/Day of the Dead Vocab.mp3",
+        "transcript": "DVD1 Original Effortless English/Lever 1/Bai 01 Day of the dead/Day of the Dead.pdf",
+        "vocab_pdf": null,
+        "mini_story_transcript": "DVD1 Original Effortless English/Lever 1/Bai 01 Day of the dead/Day of the dead_MS.pdf"
+      }
+    },
+    {
+      "id": 2,
+      "title": "A kiss",
+      "dvd": "DVD1 Original Effortless English",
+      "level": "Lever 1",
+      "files": {
+        "audio": "DVD1 Original Effortless English/Lever 1/Bai 02 A kiss/A Kiss Audio.mp3",
+        "mini_story": "DVD1 Original Effortless English/Lever 1/Bai 02 A kiss/A Kiss MS-B.mp3",
+        "vocabulary": "DVD1 Original Effortless English/Lever 1/Bai 02 A kiss/A Kiss Vocab.mp3",
+        "transcript": "DVD1 Original Effortless English/Lever 1/Bai 02 A kiss/1A Kiss Text.pdf",
+        "vocab_pdf": null,
+        "mini_story_transcript": "DVD1 Original Effortless English/Lever 1/Bai 02 A kiss/MS A Kiss Text.pdf"
+      }
+    },
+    {
+      "id": 3,
+      "title": "Bubba's food",
+      "dvd": "DVD1 Original Effortless English",
+      "level": "Lever 1",
+      "files": {
+        "audio": "DVD1 Original Effortless English/Lever 1/Bai 03 Bubba's food/Bubba-'s Food Audio.mp3",
+        "mini_story": "DVD1 Original Effortless English/Lever 1/Bai 03 Bubba's food/Bubbas Food MS-C.mp3",
+        "vocabulary": "DVD1 Original Effortless English/Lever 1/Bai 03 Bubba's food/Bubba-'s Food Vocab.mp3",
+        "transcript": "DVD1 Original Effortless English/Lever 1/Bai 03 Bubba's food/Bubbas Food Text.pdf",
+        "vocab_pdf": null,
+        "mini_story_transcript": "DVD1 Original Effortless English/Lever 1/Bai 03 Bubba's food/Bubbafood-'s all MS.pdf"
+      }
+    },
+    {
+      "id": 4,
+      "title": "Changed",
+      "dvd": "DVD1 Original Effortless English",
+      "level": "Lever 1",
+      "files": {
+        "audio": "DVD1 Original Effortless English/Lever 1/Bai 04 Changed/Changed Audio.mp3",
+        "mini_story": "DVD1 Original Effortless English/Lever 1/Bai 04 Changed/Changed MS-B.mp3",
+        "vocabulary": "DVD1 Original Effortless English/Lever 1/Bai 04 Changed/Changed Vocab.mp3",
+        "transcript": "DVD1 Original Effortless English/Lever 1/Bai 04 Changed/Changed.pdf",
+        "vocab_pdf": null,
+        "mini_story_transcript": "DVD1 Original Effortless English/Lever 1/Bai 04 Changed/changed all MS.pdf"
+      }
+    },
+    {
+      "id": 5,
+      "title": "Drag",
+      "dvd": "DVD1 Original Effortless English",
+      "level": "Lever 1",
+      "files": {
+        "audio": "DVD1 Original Effortless English/Lever 1/Bai 05 Drag/1. Drag Audio.mp3",
+        "mini_story": "DVD1 Original Effortless English/Lever 1/Bai 05 Drag/4. Drag MS-B.mp3",
+        "vocabulary": "DVD1 Original Effortless English/Lever 1/Bai 05 Drag/2. Drag Vocab.mp3",
+        "transcript": "DVD1 Original Effortless English/Lever 1/Bai 05 Drag/Drag.pdf",
+        "vocab_pdf": null,
+        "mini_story_transcript": "DVD1 Original Effortless English/Lever 1/Bai 05 Drag/MS.Drag.pdf"
+      }
+    },
+    {
+      "id": 6,
+      "title": "Intimacy",
+      "dvd": "DVD1 Original Effortless English",
+      "level": "Lever 1",
+      "files": {
+        "audio": "DVD1 Original Effortless English/Lever 1/Bai 06 Intimacy/1.Intimacy Audio.mp3",
+        "mini_story": "DVD1 Original Effortless English/Lever 1/Bai 06 Intimacy/4. Intimacy MS-B.mp3",
+        "vocabulary": "DVD1 Original Effortless English/Lever 1/Bai 06 Intimacy/2. Intimacy Vocab.mp3",
+        "transcript": "DVD1 Original Effortless English/Lever 1/Bai 06 Intimacy/Intimacy Text.pdf",
+        "vocab_pdf": null,
+        "mini_story_transcript": "DVD1 Original Effortless English/Lever 1/Bai 06 Intimacy/MS Intimacy Text.pdf"
+      }
+    },
+    {
+      "id": 7,
+      "title": "Secret love",
+      "dvd": "DVD1 Original Effortless English",
+      "level": "Lever 1",
+      "files": {
+        "audio": "DVD1 Original Effortless English/Lever 1/Bai 07 Secret_love/Secret+Love+Audio.mp3",
+        "mini_story": "DVD1 Original Effortless English/Lever 1/Bai 07 Secret_love/Secret+Love+MS-B.mp3",
+        "vocabulary": "DVD1 Original Effortless English/Lever 1/Bai 07 Secret_love/Secret+Love+Vocab.mp3",
+        "transcript": "DVD1 Original Effortless English/Lever 1/Bai 07 Secret_love/Secret+Love.pdf",
+        "vocab_pdf": null,
+        "mini_story_transcript": "DVD1 Original Effortless English/Lever 1/Bai 07 Secret_love/MS+Secret+Love.pdf"
+      }
+    },
+    {
+      "id": 8,
+      "title": "The race",
+      "dvd": "DVD1 Original Effortless English",
+      "level": "Lever 1",
+      "files": {
+        "audio": "DVD1 Original Effortless English/Lever 1/Bai 08 The race/The+Race+Audio.mp3",
+        "mini_story": "DVD1 Original Effortless English/Lever 1/Bai 08 The race/The+Race+MS.mp3",
+        "vocabulary": "DVD1 Original Effortless English/Lever 1/Bai 08 The race/The+Race+Vocab.mp3",
+        "transcript": "DVD1 Original Effortless English/Lever 1/Bai 08 The race/1+The+Race+Text.pdf",
+        "vocab_pdf": null,
+        "mini_story_transcript": "DVD1 Original Effortless English/Lever 1/Bai 08 The race/The-Race-MS-Text.pdf"
+      }
+    },
+    {
+      "id": 9,
+      "title": "female seeks mal",
+      "dvd": "DVD2 Flow English Lessons",
+      "level": "Intermediate",
+      "files": {
+        "audio": "DVD2 Flow English Lessons/bai 04 female_seeks_mal/Female Seeks Male.mp3",
+        "mini_story": "DVD2 Flow English Lessons/bai 04 female_seeks_mal/Female+Seeks+Male+MS.mp3",
+        "vocabulary": null,
+        "transcript": "DVD2 Flow English Lessons/bai 04 female_seeks_mal/1+Female+Seeks+Male.pdf",
+        "vocab_pdf": null
+      }
+    },
+    {
+      "id": 10,
+      "title": "goats being hired",
+      "dvd": "DVD2 Flow English Lessons",
+      "level": "Intermediate",
+      "files": {
+        "audio": "DVD2 Flow English Lessons/bai 05 goats_being_hired/Goats+Being+Hired.mp3",
+        "mini_story": "DVD2 Flow English Lessons/bai 05 goats_being_hired/Goats+Being+Hired+MS.mp3",
+        "vocabulary": null,
+        "transcript": "DVD2 Flow English Lessons/bai 05 goats_being_hired/1+Goats+Being+Hired.pdf",
+        "vocab_pdf": null
+      }
+    },
+    {
+      "id": 11,
+      "title": "green peanut butt",
+      "dvd": "DVD2 Flow English Lessons",
+      "level": "Intermediate",
+      "files": {
+        "audio": "DVD2 Flow English Lessons/bai 06 green_peanut_butt/Green+Peanut+Butter+Audio.mp3",
+        "mini_story": "DVD2 Flow English Lessons/bai 06 green_peanut_butt/Green Peanut Butter MS.mp3",
+        "vocabulary": null,
+        "transcript": "DVD2 Flow English Lessons/bai 06 green_peanut_butt/1+Green+Peanut+Butter.pdf",
+        "vocab_pdf": null
+      }
+    },
+    {
+      "id": 12,
+      "title": "mama s boys less",
+      "dvd": "DVD2 Flow English Lessons",
+      "level": "Intermediate",
+      "files": {
+        "audio": "DVD2 Flow English Lessons/bai 07 mama_s_boys_less/Mamas Boys Audio.mp3",
+        "mini_story": "DVD2 Flow English Lessons/bai 07 mama_s_boys_less/Mamas Boys MS.mp3",
+        "vocabulary": null,
+        "transcript": "DVD2 Flow English Lessons/bai 07 mama_s_boys_less/1 Mamas Boys.pdf",
+        "vocab_pdf": null
+      }
+    },
+    {
+      "id": 13,
+      "title": "man injured lesson",
+      "dvd": "DVD2 Flow English Lessons",
+      "level": "Intermediate",
+      "files": {
+        "audio": "DVD2 Flow English Lessons/bai 08 man_injured_lesson/Man Injured Audio.mp3",
+        "mini_story": "DVD2 Flow English Lessons/bai 08 man_injured_lesson/Man Injured MS II.mp3",
+        "vocabulary": null,
+        "transcript": "DVD2 Flow English Lessons/bai 08 man_injured_lesson/1 Man Injured.pdf",
+        "vocab_pdf": null
+      }
+    },
+    {
+      "id": 14,
+      "title": "sick in india",
+      "dvd": "DVD2 Flow English Lessons",
+      "level": "Intermediate",
+      "files": {
+        "audio": "DVD2 Flow English Lessons/bai 09 sick in india/Sick In India audio.mp3",
+        "mini_story": "DVD2 Flow English Lessons/bai 09 sick in india/Sick In India MS.mp3",
+        "vocabulary": null,
+        "transcript": "DVD2 Flow English Lessons/bai 09 sick in india/1 Sick In India.pdf",
+        "vocab_pdf": null
+      }
+    },
+    {
+      "id": 15,
+      "title": "starving bug less",
+      "dvd": "DVD2 Flow English Lessons",
+      "level": "Intermediate",
+      "files": {
+        "audio": "DVD2 Flow English Lessons/bai 10 starving_bug_less/Starving Bug Audio.mp3",
+        "mini_story": "DVD2 Flow English Lessons/bai 10 starving_bug_less/Starving+Bug+MS.mp3",
+        "vocabulary": null,
+        "transcript": "DVD2 Flow English Lessons/bai 10 starving_bug_less/1 Starving Bug.pdf",
+        "vocab_pdf": null
+      }
+    },
+    {
+      "id": 16,
+      "title": "super cow lessons",
+      "dvd": "DVD2 Flow English Lessons",
+      "level": "Intermediate",
+      "files": {
+        "audio": "DVD2 Flow English Lessons/bai 11 super_cow_lessons/Super+Cow.mp3",
+        "mini_story": "DVD2 Flow English Lessons/bai 11 super_cow_lessons/Super+Cow+MS.mp3",
+        "vocabulary": null,
+        "transcript": "DVD2 Flow English Lessons/bai 11 super_cow_lessons/Super Cow Past.pdf",
+        "vocab_pdf": null
+      }
+    },
+    {
+      "id": 17,
+      "title": "eat your vegetabl",
+      "dvd": "DVD2 Flow English Lessons",
+      "level": "Intermediate",
+      "files": {
+        "audio": "DVD2 Flow English Lessons/bai 12 eat_your_vegetabl/Eat+Your+Vegetables.mp3",
+        "mini_story": "DVD2 Flow English Lessons/bai 12 eat_your_vegetabl/Eat Your Vegetables MS.mp3",
+        "vocabulary": null,
+        "transcript": "DVD2 Flow English Lessons/bai 12 eat_your_vegetabl/Eat Your Vegetables (Past).pdf",
+        "vocab_pdf": null
+      }
+    },
+    {
+      "id": 18,
+      "title": "lemon dog part 1",
+      "dvd": "DVD2 Flow English Lessons",
+      "level": "Intermediate",
+      "files": {
+        "audio": "DVD2 Flow English Lessons/bai 14 lemon_dog_part_1_/Lemon Dog.mp3",
+        "mini_story": "DVD2 Flow English Lessons/bai 14 lemon_dog_part_1_/Lemon Dog MS.mp3",
+        "vocabulary": null,
+        "transcript": "DVD2 Flow English Lessons/bai 14 lemon_dog_part_1_/Lemon Dog 1..pdf",
+        "vocab_pdf": null
+      }
+    },
+    {
+      "id": 19,
+      "title": "lemon dog pt 2 le",
+      "dvd": "DVD2 Flow English Lessons",
+      "level": "Intermediate",
+      "files": {
+        "audio": "DVD2 Flow English Lessons/bai 15 lemon_dog_pt_2_le/Lemon Dog Part 2.mp3",
+        "mini_story": "DVD2 Flow English Lessons/bai 15 lemon_dog_pt_2_le/Lemon Dog MS pt 2.mp3",
+        "vocabulary": null,
+        "transcript": "DVD2 Flow English Lessons/bai 15 lemon_dog_pt_2_le/Lemon+Dog+Pt.+2.pdf",
+        "vocab_pdf": null
+      }
+    },
+    {
+      "id": 20,
+      "title": "mosquitos lessons",
+      "dvd": "DVD2 Flow English Lessons",
+      "level": "Intermediate",
+      "files": {
+        "audio": "DVD2 Flow English Lessons/bai 16 mosquitos_lessons/Mosquitos Audio.mp3",
+        "mini_story": "DVD2 Flow English Lessons/bai 16 mosquitos_lessons/Mosquitos MS.mp3",
+        "vocabulary": null,
+        "transcript": "DVD2 Flow English Lessons/bai 16 mosquitos_lessons/Mosquitos.pdf",
+        "vocab_pdf": null
+      }
+    },
+    {
+      "id": 21,
+      "title": "movie star lessons",
+      "dvd": "DVD2 Flow English Lessons",
+      "level": "Intermediate",
+      "files": {
+        "audio": "DVD2 Flow English Lessons/bai 17 movie_star_lessons/Movie Star.mp3",
+        "mini_story": "DVD2 Flow English Lessons/bai 17 movie_star_lessons/Movie Star MSII.mp3",
+        "vocabulary": null,
+        "transcript": "DVD2 Flow English Lessons/bai 17 movie_star_lessons/Movie+Star.pdf",
+        "vocab_pdf": null
+      }
+    },
+    {
+      "id": 22,
+      "title": "roach vacation le",
+      "dvd": "DVD2 Flow English Lessons",
+      "level": "Intermediate",
+      "files": {
+        "audio": "DVD2 Flow English Lessons/bai 18 roach_vacation_le/Roach Vacation Audio.mp3",
+        "mini_story": "DVD2 Flow English Lessons/bai 18 roach_vacation_le/Roach Vacation MS.mp3",
+        "vocabulary": null,
+        "transcript": "DVD2 Flow English Lessons/bai 18 roach_vacation_le/Roach+Vacation.pdf",
+        "vocab_pdf": null
+      }
+    }
+  ]
+}
